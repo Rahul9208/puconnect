@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PUConnect - My Profile</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="./profile.css" />
+</head>
+<body>
+  <header class="main-header">
+    <div class="logo">
+      <img src="../Pondy_Univ_logo1.png" alt="PUConnect Logo" class="nav-logo">
+      <h2>PUConnect</h2>
+    </div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search posts, departments, users..." />
+    </div>
+    <div class="header-actions">
+      <button class="create-post-btn">＋ Create Post</button>
+      <div id="createPostModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" id="closeModal">&times;</span>
+        <h2>Create New Post</h2>
+        <input type="text" id="postTitle" placeholder="Post Title" required />
+        <textarea id="postText" placeholder="What's on your mind?" rows="4"></textarea>
+        <input type="file" id="imageInput" accept="image/*" />
+        <div id="imagePreviewContainer">
+            <img id="imagePreview" src="#" alt="Preview" class="hidden" />
+        </div>
+        <button id="submitPost">Post</button>
+    </div>
+</div>
+      <div class="profile-menu">
+        <img src="https://i.pravatar.cc/30" alt="Profile" class="profile-pic" id="profilePic" />
+        <span id="header-username"></span>
+        <div class="dropdown hidden">
+          <a href="profile.html" id="myProfile">My Profile</a>
+          <a href="#" id="settings">Settings</a>
+          <a href="#" id="logoutBtn">Logout</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h2>PUConnect</h2>
+      <ul>
+        <li><a href="../index.html">🏠 Home</a></li>
+        <li><a href="#">📚 Departments</a></li>
+        <li><a href="#">📝 Announcements</a></li>
+        <li><a href="#">🎓 Students</a></li>
+        <li><a href="#">🧑‍🏫 Faculty</a></li>
+        <li><a href="#">📢 Events</a></li>
+      </ul>
+    </aside>
+
+    <main class="profile-main">
+      <div class="profile-card">
+        <div class="profile-header">
+          <img src="https://i.pravatar.cc/100" alt="Profile Picture" class="profile-avatar" id="profile-avatar">
+          <h1 id="user-full-name">Full Name</h1>
+          <p id="user-type">Student</p>
+        </div>
+        <div class="profile-details">
+          <p><strong>Email:</strong> <span id="user-email"></span></p>
+          <p><strong>Department:</strong> <span id="user-department"></span></p>
+        </div>
+        <button class="edit-profile-btn">Edit Profile</button>
+      </div>
+
+      <h2 class="section-title">My Posts</h2>
+      <div class="feed profile-feed" id="user-posts-feed">
+                <div class="post" data-post-id="123" data-user-id="user1">
+          <div class="vote-bar">
+            <button class="upvote">▲</button>
+            <span class="vote-count">0</span>
+            <button class="downvote">▼</button>
+          </div>
+          <div class="post-body">
+            <div class="post-header">
+              <h3>New Hostel Rules Announced</h3>
+              <div class="post-actions hidden">
+                <button class="edit-btn">Edit</button>
+                <button class="delete-btn">Delete</button>
+              </div>
+            </div>
+            <p class="meta">Posted by @warden • 3h ago</p>
+            <p class="content">This is a sample of a post from the current user.</p>
+            <button class="toggle-comments">💬 2 Comments</button>
+            <div class="comments hidden">
+              <div class="comment-list">
+                <p><strong>@rahul:</strong> Thanks for letting us know.</p>
+                <p><strong>@deepa:</strong> Can we request extension during exams?</p>
+              </div>
+              <div class="comment-input">
+                <input type="text" placeholder="Add a comment..." />
+                <button class="send-comment">Send</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="../auth-check.js"></script>
+  <script type="module" src="../home-logout.js"></script>
+  <script type="module" src="./profile.js"></script>
+</body>
+</html>

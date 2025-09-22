@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PUConnect - Announcements</title>
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="./announcements.css">
+
+  <link rel="stylesheet" href="/common.css">
+
+</head>
+
+<body>
+
+  <header class="main-header">
+
+    <div class="logo">
+
+      <img src="https://via.placeholder.com/35x35/003366/ffffff?text=PU" alt="PUConnect Logo" class="nav-logo">
+
+      <h2>PUConnect</h2>
+
+    </div>
+
+    <div class="search-bar">
+
+      <input type="text" placeholder="Search announcements...">
+
+    </div>
+
+    <div class="header-actions">
+
+      <button class="create-post-btn">＋ Create Post</button>
+
+      <div class="profile-menu">
+
+        <img src="https://i.pravatar.cc/35" alt="Profile" class="profile-pic" id="profilePic">
+
+        <span id="header-username">John Doe</span>
+
+        <div class="dropdown hidden">
+
+          <a href="#" id="myProfile">My Profile</a>
+
+          <a href="#" id="settings">Settings</a>
+
+          <a href="#" id="logoutBtn">Logout</a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </header>
+
+ 
+
+  <div class="container">
+
+    <aside class="sidebar">
+
+      <h2>PUConnect</h2>
+
+      <ul>
+
+        <li><a href="/home/index.html"><i class="fas fa-home"></i> Home</a></li>
+
+        <li><a href="/departments/departments.html"><i class="fas fa-book"></i> Departments</a></li>
+
+        <li><a href="./announcements.html" class="active"><i class="fas fa-bullhorn"></i> Announcements</a></li>
+
+        <li><a href=""><i class="fas fa-user-graduate"></i> Students</a></li>
+
+        <li><a href="#"><i class="fas fa-chalkboard-teacher"></i> Faculty</a></li>
+
+        <li><a href="#"><i class="fas fa-calendar-alt"></i> Events</a></li>
+
+      </ul>
+
+    </aside>
+
+
+
+    <main class="feed">
+
+      <h2 class="page-title">Announcements</h2>
+
+     
+
+      <div class="filter-bar">
+
+        <span>Filter by:</span>
+
+        <div class="filter-item active">All</div>
+
+        <div class="filter-item">Academic</div>
+
+        <div class="filter-item">Events</div>
+
+        <div class="filter-item">Urgent</div>
+
+        <div class="filter-item">My Department</div>
+
+      </div>
+
+     
+
+      <div class="announcements-grid">
+
+        <!-- Announcement 1 -->
+
+        <div class="announcement-card priority-high">
+
+          <div class="announcement-header">
+
+            <span class="announcement-category category-urgent">Urgent</span>
+
+            <span class="announcement-time">2 hours ago</span>
+
+          </div>
+
+          <div class="announcement-body">
+
+            <h3 class="announcement-title">Campus Power Outage - Classes Canceled</h3>
+
+            <p class="announcement-content">Due to unexpected power outage in the main campus building, all classes scheduled for today after 2 PM are canceled. Maintenance team is working to restore power as soon as possible.</p>
+
+          </div>
+
+          <div class="announcement-footer">
+
+            <div class="announcement-author">
+
+              <img src="https://i.pravatar.cc/30?img=8" alt="Admin" class="author-avatar">
+
+              <div>
+
+                <div class="author-name">Campus Administration</div>
+
+                <div class="author-role">University Admin</div>
+
+              </div>
+
+            </div>
+
+            <div class="announcement-actions">
+
+              <div class="action-btn"><i class="far fa-bookmark"></i> Save</div>
+
+              <div class="action-btn"><i class="far fa-share-square"></i> Share</div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+       
+
+        <!-- Announcement 2 -->
+
+        <div class="announcement-card priority-medium">
+
+          <div class="announcement-header">
+
+            <span class="announcement-category category-academic">Academic</span>
+
+            <span class="announcement-time">1 day ago</span>
+
+          </div>
+
+          <div class="announcement-body">
+
+            <h3 class="announcement-title">Final Exam Schedule Released</h3>
+
+            <p class="announcement-content">The final examination schedule for the Spring 2023 semester has been published. Please check the student portal for your specific exam dates and times.</p>
+
+          </div>
+
+          <div class="announcement-footer">
+
+            <div class="announcement-author">
+
+              <img src="https://i.pravatar.cc/30?img=11" alt="Professor" class="author-avatar">
+
+              <div>
+
+                <div class="author-name">Dr. Sarah Johnson</div>
+
+                <div class="author-role">Dean of Academics</div>
+
+              </div>
+
+            </div>
+
+            <div class="announcement-actions">
+
+              <div class="action-btn"><i class="far fa-bookmark"></i> Save</div>
+
+              <div class="action-btn"><i class="far fa-share-square"></i> Share</div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+       
+
+        <!-- Announcement 3 -->
+
+        <div class="announcement-card priority-low">
+
+          <div class="announcement-header">
+
+            <span class="announcement-category category-event">Event</span>
+
+            <span class="announcement-time">3 days ago</span>
+
+          </div>
+
+          <div class="announcement-body">
+
+            <h3 class="announcement-title">Annual Science Festival Next Week</h3>
+
+            <p class="announcement-content">The Department of Science is hosting its annual Science Festival from March 15-17. There will be exhibits, workshops, and guest speakers. All students and faculty are invited to participate.</p>
+
+          </div>
+
+          <div class="announcement-footer">
+
+            <div class="announcement-author">
+
+              <img src="https://i.pravatar.cc/30?img=14" alt="Professor" class="author-avatar">
+
+              <div>
+
+                <div class="author-name">Prof. Robert Chen</div>
+
+                <div class="author-role">Head of Science Department</div>
+
+              </div>
+
+            </div>
+
+            <div class="announcement-actions">
+
+              <div class="action-btn"><i class="far fa-bookmark"></i> Save</div>
+
+              <div class="action-btn"><i class="far fa-share-square"></i> Share</div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <script src="./announcements.js">
+
+
+
+  </script>
+
+
+
+</body>
+
+</html>

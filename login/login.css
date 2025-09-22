@@ -1,0 +1,159 @@
+/* login.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+  --primary-blue: #003366;
+  --secondary-blue: #0053a0;
+  --text-dark: #333;
+  --text-light: #555;
+  --background-light: #f0f2f5;
+  --card-background: #fff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-image: url(./1150013-01-03-scaled-e1595228792320.jpeg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh; /* Use min-height to prevent overflow */
+}
+
+.login-header {
+  width: 100%;
+  background-color: var(--primary-blue);
+  padding: 1rem;
+  color: white;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.login-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 20px; /* Add some padding to prevent the form from hitting the edges */
+}
+
+form {
+  background-color: var(--card-background);
+  padding: 2rem 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+form h2 {
+  margin-bottom: 0.8rem;
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 1.8rem;
+}
+
+form img {
+    max-width: 120px;
+    margin-bottom: 0.8rem;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    font-size: 1rem;
+    background-color: var(--background-light);
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.05);
+}
+
+input:focus {
+  border-color: var(--secondary-blue);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 83, 160, 0.2);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--secondary-blue);
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #003d7a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+#googleLoginButton {
+  background-color: white !important;
+  color: var(--text-dark) !important;
+  border: 1px solid #ccc !important;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px !important;
+  font-weight: 500;
+}
+
+#googleLoginButton:hover {
+    background-color: #f0f0f0 !important;
+}
+
+
+p {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  margin-top: 0.8rem;
+}
+
+a {
+  color: var(--secondary-blue);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #003d7a;
+}
+
+#error-message {
+    color: red;
+    font-size: 0.85rem;
+    margin-top: 0.8rem;
+}
+
+@media (max-width: 500px) {
+  .login-container {
+    padding: 20px;
+  }
+  form {
+    padding: 2rem 1.5rem;
+  }
+}

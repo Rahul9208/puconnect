@@ -1,0 +1,124 @@
+/* Basic reset */
+* {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+ background-image: url(PHOTO-2021-09-14-15-28-11-1200x675.jpg);
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ height: 100vh;
+}
+
+.login-header {
+ width: 100%;
+ background-color: #003366;
+ padding: 1rem;
+ color: white;
+ text-align: center;
+ font-size: 1.8rem;
+ font-weight: bold;
+ box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.login-container {
+ flex: 1;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ width: 100%;
+}
+
+form, .role-selection-card {
+ background-color: white;
+ padding: 2rem 2.5rem;
+ border-radius: 12px;
+ box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+ width: 100%;
+ max-width: 400px;
+ text-align: center;
+}
+
+h2 {
+ margin-bottom: 1.5rem;
+ color: #333;
+}
+
+.role-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.role-button {
+    text-decoration: none;
+    color: white;
+    background-color: #003366;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background-color 0.2s;
+}
+
+.role-button:hover {
+    background-color: #0053a0;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select {
+ width: 100%;
+ padding: 12px;
+ margin-bottom: 1rem;
+ border: 1px solid #ccc;
+ border-radius: 6px;
+ font-size: 1rem;
+}
+
+input:focus, select:focus {
+ border-color: #003366;
+ outline: none;
+}
+
+button {
+ width: 100%;
+ padding: 12px;
+ background-color: #003366;
+ border: none;
+ border-radius: 6px;
+ color: white;
+ font-weight: bold;
+ font-size: 1rem;
+ cursor: pointer;
+ transition: background-color 0.2s;
+}
+
+button:hover {
+ background-color: #003366;
+}
+
+p {
+ margin-top: 1rem;
+ font-size: 0.9rem;
+ color: #555;
+}
+
+a {
+ color: #003366;
+ text-decoration: none;
+ font-weight: bold;
+}
+
+a:hover {
+ text-decoration: underline;
+}

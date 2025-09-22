@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Departments</title>
+
+  <link rel="stylesheet" href="departments.css">
+
+  <link rel="stylesheet" href="/common.css">
+
+  <link rel="stylesheet" href="http://localhost:3000/common.css">
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+
+</head>
+
+<body>
+
+  <header class="main-header">
+
+    <div class="logo">
+
+      <img src="../home/Pondy_Univ_logo1.png" alt="PUConnect Logo" class="nav-logo">
+
+      <h2>PUConnect</h2>
+
+    </div>
+
+    <div class="search-bar">
+
+      <input type="text" placeholder="Search posts, departments, users...">
+
+    </div>
+
+    <div class="header-actions">
+
+      <button class="create-post-btn">＋ Create Post</button>
+
+      <div class="profile-menu">
+
+        <img src="https://i.pravatar.cc/30" alt="Profile" class="profile-pic" id="profilePic">
+
+        <span id="header-username"></span>
+
+        <div class="dropdown hidden">
+
+          <a href="#" id="myProfile">My Profile</a>
+
+          <a href="#" id="settings">Settings</a>
+
+          <a href="#" id="logoutBtn">Logout</a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </header>
+
+ 
+
+  <div class="container">
+
+    <aside class="sidebar">
+
+      <h2>PUConnect</h2>
+
+      <ul>
+
+        <li><a href="/index.html">🏠 Home</a></li>
+
+        <li><a href="departments.html">📚 Departments</a></li>
+
+        <li><a href="../announcements/announcements.html">📝 Announcements</a></li>
+
+        <li><a href="#">🎓 Students</a></li>
+
+        <li><a href="#">🧑‍🏫 Faculty</a></li>
+
+        <li><a href="#">📢 Events</a></li>
+
+      </ul>
+
+    </aside>
+
+
+
+    <main class="feed">
+
+      <h2 class="page-title">Departments</h2>
+
+      <div id="departments-list" class="departments-grid">
+
+        <div class="department-card">
+
+          <h3>Computer Science</h3>
+
+        </div>
+
+        <div class="department-card">
+
+          <h3>Physics</h3>
+
+        </div>
+
+        <div class="department-card">
+
+          <h3>Chemistry</h3>
+
+        </div>
+
+      </div>
+
+    </main>
+
+  </div>
+
+
+
+  <script type="module" src="departments.js"></script>
+
+  <script type="module" src="../home/auth-check.js"></script>
+
+  <script type="module" src="../home/home-logout.js"></script>
+
+</body>
+
+</html>

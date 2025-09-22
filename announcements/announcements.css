@@ -1,0 +1,451 @@
+/* announcements.css - Only announcements-specific styles */
+
+
+
+/* Announcements Grid */
+
+.announcements-grid {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 20px;
+
+}
+
+
+
+.announcement-card {
+
+  background-color: var(--card-background);
+
+  border-radius: var(--border-radius-lg);
+
+  box-shadow: var(--shadow);
+
+  transition: all 0.2s;
+
+  cursor: pointer;
+
+  overflow: hidden;
+
+}
+
+
+
+.announcement-card:hover {
+
+  transform: translateY(-5px);
+
+  box-shadow: var(--shadow-hover);
+
+}
+
+
+
+.announcement-header {
+
+  padding: 20px 20px 10px;
+
+  border-bottom: 1px solid #eee;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+
+}
+
+
+
+.announcement-category {
+
+  padding: 4px 12px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+}
+
+
+
+.category-academic {
+
+  background-color: #e6f2ff;
+
+  color: var(--primary-blue);
+
+}
+
+
+
+.category-event {
+
+  background-color: #fff2e6;
+
+  color: #e67e22;
+
+}
+
+
+
+.category-urgent {
+
+  background-color: #ffe6e6;
+
+  color: #e74c3c;
+
+}
+
+
+
+.announcement-time {
+
+  font-size: 12px;
+
+  color: var(--text-light);
+
+}
+
+
+
+.announcement-body {
+
+  padding: 15px 20px;
+
+}
+
+
+
+.announcement-title {
+
+  font-size: 20px;
+
+  font-weight: 600;
+
+  color: var(--primary-blue);
+
+  margin-bottom: 10px;
+
+}
+
+
+
+.announcement-content {
+
+  font-size: 14px;
+
+  color: var(--text-light);
+
+  line-height: 1.6;
+
+  margin-bottom: 15px;
+
+}
+
+
+
+.announcement-footer {
+
+  padding: 10px 20px 20px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+
+
+.announcement-author {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+}
+
+
+
+.author-avatar {
+
+  width: 30px;
+
+  height: 30px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+}
+
+
+
+.author-name {
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  color: var(--text-dark);
+
+}
+
+
+
+.author-role {
+
+  font-size: 12px;
+
+  color: var(--text-light);
+
+}
+
+
+
+.announcement-actions {
+
+  display: flex;
+
+  gap: 15px;
+
+}
+
+
+
+.action-btn {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 5px;
+
+  padding: 5px 10px;
+
+  background: var(--background-light);
+
+  border-radius: var(--border-radius-sm);
+
+  font-size: 13px;
+
+  color: var(--text-light);
+
+  cursor: pointer;
+
+  transition: all 0.2s;
+
+}
+
+
+
+.action-btn:hover {
+
+  background: #e6e6e6;
+
+}
+
+
+
+/* Priority indicators */
+
+.priority-high {
+
+  border-left: 4px solid #e74c3c;
+
+}
+
+
+
+.priority-medium {
+
+  border-left: 4px solid #f39c12;
+
+}
+
+
+
+.priority-low {
+
+  border-left: 4px solid #2ecc71;
+
+}
+
+
+
+/* Responsive design for announcements */
+
+@media (max-width: 768px) {
+
+  .announcement-header,
+
+  .announcement-footer {
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    align-items: flex-start;
+
+  }
+
+ 
+
+  .announcement-actions {
+
+    width: 100%;
+
+    justify-content: space-between;
+
+  }
+
+}
+
+/* Filter Bar Styles */
+
+.filter-bar {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 15px 20px;
+
+  background: var(--card-background);
+
+  border-radius: var(--border-radius-lg);
+
+  box-shadow: var(--shadow);
+
+  margin-bottom: 20px;
+
+  flex-wrap: wrap;
+
+}
+
+
+
+.filter-label {
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  color: var(--text-dark);
+
+  white-space: nowrap;
+
+}
+
+
+
+.filter-options {
+
+  display: flex;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+
+}
+
+
+
+.filter-option {
+
+  padding: 8px 16px;
+
+  background: var(--background-light);
+
+  border: none;
+
+  border-radius: 20px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+
+  font-weight: 500;
+
+  color: var(--text-light);
+
+  transition: all 0.3s ease;
+
+  white-space: nowrap;
+
+}
+
+
+
+/* Filter Bar - Matching your previous style */
+
+.filter-bar {
+
+  display: flex;
+
+  gap: 15px;
+
+  padding: 15px;
+
+  background: var(--card-background);
+
+  border-radius: var(--border-radius-lg);
+
+  box-shadow: var(--shadow);
+
+  margin-bottom: 20px;
+
+  flex-wrap: wrap;
+
+  align-items: center;
+
+}
+
+
+
+.filter-item {
+
+  padding: 8px 15px;
+
+  background: var(--background-light);
+
+  border-radius: 20px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+
+  transition: all 0.2s;
+
+}
+
+
+
+.filter-item.active {
+
+  background: var(--primary-blue);
+
+  color: white;
+
+}
+
+
+
+.filter-item:hover {
+
+  background: var(--secondary-blue);
+
+  color: white;
+
+}
